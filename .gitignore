@@ -263,3 +263,4 @@ dist-ssr
 *.sw?
 
 .claude/
+.agents/memory/local/
